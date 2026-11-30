@@ -4,9 +4,6 @@
       <h1>Resumen financiero</h1>
       <p>Cartera activa y control de cuenta corriente</p>
     </div>
-    <button type="button" class="btn-refresh" (click)="cargarDashboardGlobal()" [disabled]="cargando">
-      ↻ Actualizar datos
-    </button>
   </header>
 
   @if (mensajeExito) {
@@ -26,7 +23,7 @@
  
   <section class="kpis-4-grid">
     <article class="kpi-card">
-      <span class="kpi-title">👥 Clientes Registrados</span>
+      <span class="kpi-title">Clientes Registrados</span>
       <div class="kpi-bottom">
         <strong class="kpi-number">{{ clientesTotales.length }}</strong>
         <span class="kpi-pill green">Registrados</span>
@@ -34,7 +31,7 @@
     </article>
 
     <article class="kpi-card">
-      <span class="kpi-title">✦ Servicios Registrados</span>
+      <span class="kpi-title">Servicios Registrados</span>
       <div class="kpi-bottom">
         <strong class="kpi-number">{{ comprasTotales.length }}</strong>
         <span class="kpi-pill gray">Compras totales</span>
@@ -42,7 +39,7 @@
     </article>
 
     <article class="kpi-card">
-      <span class="kpi-title">💼 Créditos en Curso (Método Francés)</span>
+      <span class="kpi-title">Créditos en Curso (Método Francés)</span>
       <div class="kpi-bottom">
         <strong class="kpi-number">{{ creditosEnCurso.length }}</strong>
         <span class="kpi-pill gray">En cobranza</span>
@@ -50,7 +47,7 @@
     </article>
 
     <article class="kpi-card highlight-green">
-      <span class="kpi-title">📈 Cobranza Próximo Ciclo</span>
+      <span class="kpi-title">Cobranza Próximo Ciclo</span>
       <div class="kpi-bottom">
         <strong class="kpi-number">
           S/ {{ (proximaCuotaGlobal?.montoCuota ?? 0) | number:'1.2-2' }}
@@ -120,7 +117,7 @@
 
         <button type="button" class="action-btn secondary" (click)="abrirModalPagoCuota()">
           <div class="action-btn-text">
-            <strong>🕒 Registrar Pago de Cuota</strong>
+            <strong>Registrar Pago de Cuota</strong>
             <span>Registra el pago de una cuota de un cliente específico</span>
           </div>
           <span class="arrow">→</span>
